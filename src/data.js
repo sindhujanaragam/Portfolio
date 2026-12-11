@@ -13,7 +13,7 @@ export const PROFILE = {
   github: 'https://github.com/sindhujanaragam',
   resume: './Sindhuja_Naragam_Resume.pdf',
   // Optional: paste your Formspree endpoint here, e.g. https://formspree.io/f/xxxxxxx
-  formEndpoint: '',
+  formEndpoint: 'https://formspree.io/f/xoewejov',
   roles: [
     'Data Scientist Intern',
     'Data Analyst Intern',
