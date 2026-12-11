@@ -32,6 +32,15 @@ jobs:
         run: npm run build
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Set Pages source to GitHub Actions
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.repos.updateInformationAboutPagesSite({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              build_type: 'workflow',
+            })
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
