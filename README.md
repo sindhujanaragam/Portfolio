@@ -9,7 +9,7 @@ React + Vite + three.js. Dark theme, 3D project spiral, certificate ring, swipea
 
 ## Deploy
 - **Vercel:** import the repo, framework "Vite", deploy. No settings needed.
-- **GitHub Pages:** push, then upload the `dist/` folder (or use the gh-pages package). `base` is already `./`.
+- **GitHub Pages:** set the repository's Pages source to **GitHub Actions**. Pushing to `main` builds the Vite app and deploys `dist/` automatically. `base` is already `./`.
 
 ## Make the contact form send mail
 1. Create a free form at formspree.io.
